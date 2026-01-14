@@ -9,6 +9,9 @@
 html {
   height: 100%;
 }
+body {
+  background: red !important;
+}
 
 body {
   font-family: "Raleway", sans-serif;
@@ -100,5 +103,44 @@ main {
 @media (min-width: 992px) {
   .nav-item:hover {
     background-color: transparent;
+  }
+}
+
+/* ********** Maintenance Page ********** */
+
+.maintenance-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 1.5rem;
+  color: #fff;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.maintenance-icon {
+  font-size: 4.5rem;
+  color: var(--first-color);
+  animation: float 3s ease-in-out infinite;
+}
+
+.maintenance-card h1 {
+  font-weight: 700;
+}
+
+.maintenance-card p {
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
   }
 }
